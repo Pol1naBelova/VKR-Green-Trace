@@ -1,0 +1,48 @@
+@use "../../../../styles/variables" as *;
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  h2 {
+    margin: 0;
+    color: $color-text;
+    font-size: 36px;
+  }
+
+  h3 {
+    margin: 0 0 8px;
+    color: $color-primary-dark;
+  }
+
+  p {
+    margin: 0;
+    color: $color-text;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  color: $color-muted;
+  font-size: 17px;
+}
+
+.description {
+  color: $color-muted !important;
+  font-size: 21px !important;
+}
+
+.link {
+  color: $color-primary;
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}

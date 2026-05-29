@@ -1,0 +1,64 @@
+@use "../../styles/variables" as *;
+
+.button {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 20px;
+  font-weight: 800;
+  cursor: pointer;
+  letter-spacing: 0;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    background 0.18s ease;
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+}
+
+.primary {
+  background: linear-gradient(135deg, $color-primary, $color-primary-dark);
+  color: $color-white;
+  box-shadow: 0 12px 26px rgba(47, 125, 50, 0.24);
+
+  &:hover {
+    box-shadow: 0 16px 32px rgba(47, 125, 50, 0.28);
+  }
+}
+
+.secondary {
+  background: rgba(255, 255, 255, 0.78);
+  color: $color-primary-dark;
+  border: 1px solid rgba(47, 125, 50, 0.22);
+  box-shadow: $shadow-xs;
+
+  &:hover {
+    background: $color-primary-soft;
+  }
+}
+
+.danger {
+  background: $color-danger;
+  color: $color-white;
+  box-shadow: 0 12px 26px rgba(198, 40, 40, 0.18);
+}
+
+.ghost {
+  background: transparent;
+  color: $color-text;
+
+  &:hover {
+    background: #eef1eb;
+  }
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}

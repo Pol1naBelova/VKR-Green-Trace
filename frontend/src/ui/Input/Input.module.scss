@@ -1,0 +1,34 @@
+@use "../../styles/variables" as *;
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 800;
+  color: $color-heading;
+}
+
+.input {
+  border: 1px solid rgba(31, 41, 51, 0.12);
+  border-radius: $radius-md;
+  padding: 13px 15px;
+  background: rgba(255, 255, 255, 0.88);
+  color: $color-text;
+  outline: none;
+  box-shadow: $shadow-xs;
+  transition: 0.18s ease;
+
+  &:focus {
+    border-color: $color-primary;
+    box-shadow: 0 0 0 4px rgba(47, 125, 50, 0.12);
+  }
+}
+
+.error {
+  font-size: 13px;
+  color: $color-danger;
+}

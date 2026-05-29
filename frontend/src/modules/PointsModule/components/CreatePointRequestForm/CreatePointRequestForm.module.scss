@@ -1,0 +1,50 @@
+@use "../../../../styles/variables" as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.wasteTypes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.checkboxList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 12px;
+  border: 1px solid $color-border;
+  border-radius: 999px;
+  background: $color-white;
+  cursor: pointer;
+}
+
+.coords {
+  padding: 10px 12px;
+  border-radius: $radius-md;
+  background: #eef7ee;
+  color: $color-primary-dark;
+  font-size: 14px;
+  font-weight: 600;
+}

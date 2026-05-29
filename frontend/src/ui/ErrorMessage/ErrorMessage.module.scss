@@ -1,0 +1,11 @@
+@use "../../styles/variables" as *;
+
+.error {
+  padding: 12px 14px;
+  border-radius: $radius-md;
+  background: linear-gradient(135deg, #fdecea, #fff7ed);
+  border: 1px solid rgba(198, 40, 40, 0.12);
+  color: $color-danger;
+  font-size: 14px;
+  font-weight: 700;
+}

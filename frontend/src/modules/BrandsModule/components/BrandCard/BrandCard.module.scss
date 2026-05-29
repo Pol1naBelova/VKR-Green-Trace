@@ -1,0 +1,112 @@
+@use "../../../../styles/variables" as *;
+
+.button {
+  width: 100%;
+  border: none;
+  padding: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.card {
+  height: 100%;
+  min-height: 360px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  display: flex;
+  flex-direction: column;
+  transition: 0.2s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: $shadow-md;
+  }
+}
+
+.imageBox {
+  height: 170px;
+  background:
+    radial-gradient(
+      circle at 30% 20%,
+      rgba(47, 125, 50, 0.16),
+      transparent 34%
+    ),
+    #eef7ee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  span {
+    font-size: 52px;
+  }
+}
+
+.content {
+  flex: 1;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.category {
+  color: $color-primary;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, $color-primary-soft, #fff8db);
+  color: $color-primary-dark;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 28px;
+  color: $color-primary-dark;
+}
+
+.card p {
+  margin: 0;
+  color: $color-muted;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.bottom {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid $color-border;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  color: $color-muted;
+  font-size: 14px;
+
+  strong {
+    color: $color-primary-dark;
+    white-space: nowrap;
+  }
+}

@@ -1,0 +1,65 @@
+@use "../../../../styles/variables" as *;
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  h2 {
+    margin: 0;
+    color: $color-text;
+    font-size: 32px;
+  }
+}
+
+.meta {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  color: $color-muted;
+  font-size: 16px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  strong {
+    color: $color-primary-dark;
+  }
+
+  span {
+    color: $color-text;
+    line-height: 1.5;
+  }
+}
+
+.tags {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap;
+  gap: 8px !important;
+
+  span {
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #eef7ee;
+    color: $color-primary-dark;
+    font-size: 13px;
+    font-weight: 600;
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}

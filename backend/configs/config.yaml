@@ -1,0 +1,18 @@
+server:
+  host: localhost
+  port: 8080
+
+database:
+  host: localhost
+  port: 5432
+  user: postgres
+  password: superuser
+  name: green_trace
+  sslmode: disable
+
+migrations:
+  path: migrations
+
+auth:
+  jwt_secret: "change_me_secret"
+  token_ttl_hours: 24

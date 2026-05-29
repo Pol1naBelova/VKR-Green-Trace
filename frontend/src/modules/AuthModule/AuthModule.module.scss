@@ -1,0 +1,10 @@
+.module {
+  min-height: calc(100vh - 120px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  background:
+    radial-gradient(circle at 30% 10%, rgba(246, 196, 69, 0.16), transparent 28rem),
+    radial-gradient(circle at 70% 20%, rgba(47, 125, 50, 0.16), transparent 26rem);
+}

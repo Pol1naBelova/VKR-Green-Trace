@@ -1,0 +1,112 @@
+@use "../../styles/variables" as *;
+
+.header {
+  height: 78px;
+  margin: 14px auto 0;
+  width: min(1400px, calc(100% - 32px));
+  padding: 0 18px 0 20px;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 24px;
+  box-shadow: $shadow-md;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 12px;
+  z-index: 50;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 22px;
+  color: $color-primary-dark;
+}
+
+.logoIcon {
+  width: 38px;
+  height: 38px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, $color-primary, #62d2a2);
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 24px rgba(47, 125, 50, 0.22);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  a {
+    padding: 10px 12px;
+    border-radius: 999px;
+    color: $color-text;
+    font-weight: 800;
+    font-size: 14px;
+    opacity: 0.76;
+    transition: 0.2s ease;
+
+    &:hover {
+      opacity: 1;
+      color: $color-primary-dark;
+    }
+
+    &:global(.active) {
+      background: $color-primary-soft;
+      color: $color-primary-dark;
+      opacity: 1;
+    }
+  }
+}
+
+.userBlock {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.userName {
+  padding: 10px 14px !important;
+  border-radius: 999px;
+  background: linear-gradient(135deg, $color-primary-soft, #fff8db);
+  color: $color-primary-dark !important;
+  font-weight: 700;
+}
+
+.loginButton {
+  padding: 11px 18px !important;
+  border-radius: 999px;
+  background: linear-gradient(135deg, $color-primary-dark, $color-primary);
+  color: $color-white !important;
+  opacity: 1 !important;
+  font-weight: 700;
+  box-shadow: 0 12px 26px rgba(47, 125, 50, 0.22);
+
+  &:hover {
+    background: $color-primary;
+    color: $color-white !important;
+  }
+}
+
+@media (max-width: 1100px) {
+  .header {
+    height: auto;
+    min-height: 78px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .nav,
+  .userBlock {
+    flex-wrap: wrap;
+  }
+}

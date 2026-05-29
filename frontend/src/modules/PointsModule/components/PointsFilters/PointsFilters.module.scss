@@ -1,0 +1,97 @@
+@use "../../../../styles/variables" as *;
+
+.filters {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  h1 {
+    margin: 0;
+    font-size: 30px;
+    color: $color-heading;
+  }
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  h2 {
+    margin: 0;
+    font-size: 16px;
+    color: $color-text;
+  }
+}
+
+.radiusHeader {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 15px;
+  color: $color-text;
+
+  strong {
+    font-weight: 700;
+  }
+}
+
+.range {
+  width: 100%;
+  accent-color: $color-primary;
+  cursor: pointer;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip {
+  border: 1px solid rgba(31, 41, 51, 0.08);
+  border-radius: 999px;
+  padding: 9px 13px;
+  background: rgba(255, 255, 255, 0.76);
+  color: $color-text;
+  font-size: 14px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: 0.2s ease;
+
+  &:hover {
+    background: #e6eee5;
+  }
+}
+
+.chipActive {
+  background: linear-gradient(135deg, $color-primary-soft, #fff8db);
+  color: $color-primary-dark;
+  font-weight: 700;
+  box-shadow: inset 0 0 0 1px $color-primary;
+}
+
+.addButton {
+  width: 100%;
+  height: 58px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, $color-primary-dark, $color-primary);
+  color: $color-white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+
+  &:hover {
+    background: $color-primary;
+  }
+}
+
+.footer {
+  border-top: 1px solid $color-border;
+  padding-top: 18px;
+  color: $color-muted;
+  font-size: 15px;
+}

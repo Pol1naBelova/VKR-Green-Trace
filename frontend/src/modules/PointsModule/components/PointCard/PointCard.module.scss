@@ -1,0 +1,49 @@
+@use "../../../../styles/variables" as *;
+
+.card {
+  width: 100%;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(31, 41, 51, 0.08);
+  border-radius: 18px;
+  padding: 16px;
+  cursor: pointer;
+  box-shadow: $shadow-xs;
+  transition: 0.18s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: $shadow-sm;
+  }
+
+  h3 {
+    margin: 0 0 8px;
+    color: $color-primary-dark;
+  }
+
+  p {
+    margin: 0 0 12px;
+    color: $color-muted;
+    font-size: 14px;
+  }
+}
+
+.active {
+  border-color: $color-primary;
+  box-shadow: 0 0 0 4px rgba(47, 125, 50, 0.12), $shadow-sm;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+
+  span {
+    padding: 4px 8px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, $color-primary-soft, #fff8db);
+    color: $color-primary-dark;
+    font-size: 12px;
+    font-weight: 600;
+  }
+}

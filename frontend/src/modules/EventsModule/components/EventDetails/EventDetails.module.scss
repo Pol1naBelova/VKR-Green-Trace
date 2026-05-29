@@ -1,0 +1,53 @@
+@use "../../../../styles/variables" as *;
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  color: $color-muted;
+  font-size: 17px;
+}
+
+.details h2 {
+  margin: 0;
+  color: $color-text;
+  font-size: 34px;
+}
+
+.description {
+  margin: 0;
+  color: $color-muted;
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  strong {
+    color: $color-primary-dark;
+  }
+
+  span {
+    color: $color-text;
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
